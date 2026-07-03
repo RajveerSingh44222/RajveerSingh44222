@@ -1,5 +1,6 @@
 # About Me:
-Hi, I’m Rajveer Singh, an engineering undergraduate skilled in DSA, OOPs, DBMS, and MySQL. I work with C, C++, Python,FastAPI,RestAPI, HTML, and CSS, and enjoy building projects while continuously learning and improving my problem-solving skills.
+Hey, I'm Rajveer Singh—a developer passionate about building fast, scalable backend systems and automating workflows. My toolkit includes Python, FastAPI, C++, SQL, REST APIs, Redis, Docker, and modern backend practices. I'm constantly learning, building, and experimenting with new technologies, with a strong focus on writing clean code and solving meaningful engineering challenges.
+
 
 
 ## 🌐 Socials:
