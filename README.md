@@ -1,8 +1,10 @@
 # About Me:
 Hey, I'm Rajveer Singh—a developer passionate about building fast, scalable backend systems and automating workflows. My toolkit includes Python, FastAPI, C++, SQL, REST APIs, Redis, Docker, and modern backend practices. I'm constantly learning, building, and experimenting with new technologies, with a strong focus on writing clean code and solving meaningful engineering challenges.
 
-![snake gif](https://github.com/RajveerSingh44222/RajveerSingh44222/blob/output/github-snake-dark.svg)
 
+<div align="centre"
+![snake gif](https://github.com/RajveerSingh44222/RajveerSingh44222/blob/output/github-snake-dark.svg)
+</div>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rajve.er3171) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/rajveer-singh-sisodia-314266321) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/rajsisodia442) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajsisodia446@gmail.com) 
