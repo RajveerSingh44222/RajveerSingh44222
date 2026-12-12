@@ -3,7 +3,9 @@ Hey, I'm Rajveer Singh—a developer passionate about building fast, scalable ba
 
 
 <div align="centre">
-![snake gif](https://github.com/RajveerSingh44222/RajveerSingh44222/blob/output/github-snake-dark.svg)
+  
+  ![snake gif](https://github.com/RajveerSingh44222/RajveerSingh44222/blob/output/github-snake-dark.svg)
+
 </div>
 
 ## 🌐 Socials:
